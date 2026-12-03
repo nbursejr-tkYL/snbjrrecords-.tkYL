@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050505">
+<title>Color. | S.N.B.JR. Records</title>
+<meta name="description" content="Meet Color., Chicago artist, songwriter, rapper, singer, and multi-instrumentalist signed to S.N.B.JR. Records.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050505;--gold:#a96520;--gold2:#c39525;--white:#f4f1eb;--muted:#92908b;--line:#25231f}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--white);font-family:'DM Sans',sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1240px,calc(100% - 48px));margin:auto}
+header{height:78px;position:absolute;top:0;left:0;width:100%;z-index:10;border-bottom:1px solid #ffffff1c;background:#050505a6;backdrop-filter:blur(10px)}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between}
+.logo{font:800 20px 'Barlow Condensed';letter-spacing:.1em;color:var(--gold2);line-height:.9}
+.logo small{display:block;margin-top:5px;color:#aaa;font:9px 'DM Mono';letter-spacing:.2em}
+.nav-links{display:flex;align-items:center;gap:27px}.nav-links a,.back{font:10px 'DM Mono';letter-spacing:.14em;text-transform:uppercase;color:#c8c4bc}
+.nav-links a:hover,.back:hover{color:var(--gold2)}
+.menu{display:none;background:none;border:0;color:#eee;font-size:23px}
+.eyebrow{font:10px 'DM Mono';letter-spacing:.22em;text-transform:uppercase;color:#bcb7aa}
+.gold{color:var(--gold2)}
+.color-page{padding-top:78px;overflow:hidden}
+.back-row{padding:32px 0 18px}
+.back{display:inline-block;color:#9b978e}
+.sprite{background-image:url('/color/color-sprite.webp');background-size:300% 300%;background-repeat:no-repeat;background-color:#181715}
+.pos-hero{background-position:0 0}.pos-press{background-position:50% 0}.pos-gallery1{background-position:100% 0}.pos-gallery2{background-position:0 50%}.pos-gallery3{background-position:50% 50%}.pos-tote{background-position:100% 50%}.pos-shirt{background-position:0 100%}.pos-tnt{background-position:50% 100%}.pos-authentic{background-position:100% 100%}
+.hero-photo{width:100%;aspect-ratio:1.12;max-height:900px;background-size:300% 300%;background-position:0 0;filter:brightness(.78) saturate(.78)}
+.identity{padding:34px 0 0}
+.artist-genre{font:10px 'DM Mono';letter-spacing:.2em;text-transform:uppercase;color:var(--gold2)}
+h1,h2,h3,p{margin-top:0}
+h1{font:800 clamp(46px,7vw,76px)/.92 'Barlow Condensed';text-transform:uppercase;margin:10px 0 20px;letter-spacing:.01em}
+.artist-actions{display:flex;gap:9px;flex-wrap:wrap}
+.action{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 17px;background:#542605;color:#f3eee6;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;transition:.2s;border:1px solid #6b3308}
+.action:hover{background:#87410b}.action.outline{background:transparent;border-color:#39352f;color:#ddd}
+.bio{max-width:810px;padding:34px 0 96px;color:#96928b;font-size:14px;line-height:1.95}
+.bio p{margin-bottom:16px}
+.section{padding:88px 0;border-top:1px solid #ffffff12}
+.section-heading{font:700 clamp(35px,5vw,54px)/.95 'Barlow Condensed';text-transform:uppercase;margin:9px 0 28px}
+.press-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.press-photo{width:100%;aspect-ratio:1.32;filter:brightness(.88)}
+.press-copy{max-width:590px}.press-copy .source{font:10px 'DM Mono';color:#aaa;letter-spacing:.16em;text-transform:uppercase}
+.press-copy h3{font:700 clamp(32px,4vw,50px)/.96 'Barlow Condensed';text-transform:uppercase;margin:14px 0 18px}
+.press-copy p{font-size:13px;line-height:1.9;color:#96928b}
+.press-link{display:inline-block;margin-top:10px;color:var(--gold2);font:10px 'DM Mono';letter-spacing:.16em;text-transform:uppercase}
+.gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gallery-photo{aspect-ratio:1;background-size:300% 300%;filter:brightness(.88);transition:filter .3s}
+.gallery-photo:hover{filter:brightness(1)}
+.booking{padding:75px 0 95px;border-top:1px solid #ffffff12}
+.booking h2{font:700 clamp(40px,6vw,62px)/.95 'Barlow Condensed';text-transform:uppercase;margin:10px 0 18px}
+.booking p{max-width:540px;color:#96928b;font-size:14px;line-height:1.9;margin-bottom:25px}
+.merch-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.product-photo{aspect-ratio:1;background-size:300% 300%;background-color:#bbb}
+.sale{display:inline-block;margin-top:17px;padding:5px 8px;background:#861d1d;color:#fff;font:9px 'DM Mono';letter-spacing:.14em}
+.product-type{display:block;margin-top:12px;color:var(--gold2);font:9px 'DM Mono';letter-spacing:.18em;text-transform:uppercase}
+.product h3{font:600 24px 'Barlow Condensed';text-transform:uppercase;margin:5px 0 8px}
+.product p{font-size:12px;line-height:1.7;color:#a09c94;max-width:480px;margin-bottom:16px}
+.price{color:var(--gold2);font-weight:700;font-size:19px}.old-price{color:#777;font-size:11px;text-decoration:line-through;margin-left:8px}
+.buy{display:inline-flex;margin-top:14px;padding:12px 17px;background:#87500b;color:#fff;font:10px 'DM Mono';letter-spacing:.1em;text-transform:uppercase}
+.release-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.release-photo{aspect-ratio:1;background-size:300% 300%}
+.release-type{display:block;margin-top:14px;color:var(--gold2);font:9px 'DM Mono';letter-spacing:.16em;text-transform:uppercase}
+.release h3{font:600 27px 'Barlow Condensed';text-transform:uppercase;margin:5px 0}
+.release p{font-size:12px;color:#a09c94;line-height:1.7}
+.listen{display:inline-block;color:var(--gold2);font:10px 'DM Mono';letter-spacing:.15em;text-transform:uppercase;border-bottom:1px solid #805b2b;padding-bottom:7px}
+footer{border-top:1px solid var(--line);padding:42px 0 22px;color:#888}
+.footer-row{display:flex;align-items:center;justify-content:space-between;gap:25px}
+.footer-row p{font-size:11px;line-height:1.8;margin:0}.footer-row a{color:#c5a15b;font:10px 'DM Mono';letter-spacing:.1em;text-transform:uppercase}
+.copyright{border-top:1px solid #25231f;margin-top:28px;padding-top:18px;color:#69655f;font:9px 'DM Mono';letter-spacing:.1em}
+@media(max-width:760px){
+ .wrap{width:calc(100% - 34px)}.nav-links{display:none;position:absolute;top:78px;left:0;right:0;background:#090909;padding:22px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.menu{display:block}
+ .color-page{padding-top:78px}.back-row{padding:40px 0 20px}
+ .hero-photo{aspect-ratio:1/1;max-height:none}
+ .identity{padding-top:30px}h1{font-size:44px}
+ .artist-actions{gap:7px}.action{padding:12px 13px;font-size:9px}
+ .bio{padding:27px 0 70px;font-size:13px;line-height:1.85}
+ .section{padding:70px 0}.press-grid{grid-template-columns:1fr;gap:26px}.press-photo{aspect-ratio:1.32}.press-copy h3{font-size:37px}
+ .gallery-grid{gap:8px}.booking{padding:65px 0 75px}.booking h2{font-size:45px}
+ .merch-grid{gap:12px}.product h3{font-size:21px}.product p{font-size:11px}.price{font-size:17px}.buy{font-size:9px;padding:11px 12px}
+ .release-grid{gap:12px}.release h3{font-size:22px}.release p{font-size:11px}
+ .footer-row{align-items:flex-start;flex-direction:column;gap:10px}
+}
+@media(max-width:420px){.merch-grid,.release-grid{grid-template-columns:1fr}.product-photo{aspect-ratio:1.05}.action{flex:1}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="/">S.N.B.JR.<small>RECORDS</small></a><nav class="nav-links" id="navLinks"><a href="/#artists">All Artists</a><a href="#press">Press</a><a href="#gallery">Gallery</a><a href="#merch">Merch</a><a href="#music">Music</a><a href="#booking">Booking</a></nav><button class="menu" id="menu" aria-label="Toggle navigation">☰</button></div></header>
+<main class="color-page">
+<div class="wrap back-row"><a class="back" href="/#artists">← All Artists</a></div>
+<section class="wrap">
+  <div class="sprite hero-photo pos-hero" role="img" aria-label="Color. performing on stage"></div>
+  <div class="identity"><div class="artist-genre">HIP-HOP / R&amp;B</div><h1>COLOR.</h1>
+    <div class="artist-actions">
+      <a class="action" href="https://open.spotify.com/search/Color.%20TNT" target="_blank" rel="noreferrer">▷ Spotify</a>
+      <a class="action" href="https://music.apple.com/us/search?term=Color.%20TNT" target="_blank" rel="noreferrer">♫ Apple Music</a>
+      <a class="action" href="mailto:info@snbjrrecords.co?subject=Booking%20Inquiry%20for%20Color.">✉ Book Now</a>
+      <a class="action outline" href="https://www.instagram.com/oneandonlycolor/" target="_blank" rel="noreferrer">◎ Instagram</a>
+    </div>
+  </div>
+  <div class="bio">
+    <p>A Chicago native writing poetry, rapping, singing, and playing instruments since the age of 8 — deeply influenced by André 3000, Erykah Badu, Notorious B.I.G., and CeeLo Green. Color. has graced the Summer Smash Showcase stage, toured the Midwest with the legendary Sofar Sounds organization, reached the finals of TIP Fest, and landed her single “Given” in regular rotation on Vocalo 91.1FM.</p>
+    <p>She’s brought her energy to Juneteenth celebrations, gaming conventions like Bird Bash, and stages across various summer festivals. Signed to S.N.B.JR. Records and distributed by Virgin Music Group, she continues to push boundaries with her latest single “TNT” — an honest, relatable anthem — while putting the finishing touches on a bold new project.</p>
+  </div>
+</section>
+
+<section class="section" id="press"><div class="wrap press-grid">
+  <div class="sprite press-photo pos-press" role="img" aria-label="Color. editorial portrait for These Days Magazine"></div>
+  <div class="press-copy"><div class="eyebrow">PRESS</div><p class="source">THESE DAYS MAG — NOV 2025</p><h3>“PAINTING A PICTURE OF COLOR.”</h3>
+    <p>Like the colors on a canvas, aspects of artistry come together to create a unique whole. Intangible virtuosity, perseverance, and personal history paint a bigger picture. For Color., what you give is what you get — and she is giving individuality, optimism, and pure natural talent to her music.</p>
+    <p>Color. blends instrumentals and honest lyricism to exude her mindset and outlook on life, bringing her genuine self to her artistry — a combination of parts that can only be described as Color. being Color. Period.</p>
+    <a class="press-link" href="#press">FEATURE • THESE DAYS MAGAZINE ↗</a>
+  </div>
+</div></section>
+
+<section class="section" id="gallery"><div class="wrap"><div class="eyebrow">GALLERY</div><h2 class="section-heading">PHOTOS</h2>
+  <div class="gallery-grid">
+    <div class="sprite gallery-photo pos-gallery1" role="img" aria-label="Color. portrait seated against a warm backdrop"></div>
+    <div class="sprite gallery-photo pos-gallery2" role="img" aria-label="Color. performing into a microphone"></div>
+    <div class="sprite gallery-photo pos-gallery3" role="img" aria-label="Color. seated portrait"></div>
+  </div>
+</div></section>
+
+<section class="booking" id="booking"><div class="wrap"><div class="eyebrow">BOOKING</div><h2>BOOK COLOR. NOW</h2><p>Interested in booking Color. for your event, venue, or festival? Reach out to the S.N.B.JR. Records team directly and let’s make it happen.</p>
+  <a class="action" href="mailto:info@snbjrrecords.co?subject=Booking%20Inquiry%20for%20Color.">✉ Send a booking inquiry</a>
+</div></section>
+
+<section class="section" id="merch"><div class="wrap"><div class="eyebrow">SHOP</div><h2 class="section-heading">COLOR. MERCH</h2>
+  <div class="merch-grid">
+    <article class="product"><div class="sprite product-photo pos-tote" role="img" aria-label="Reach For The Stars tote bag"></div><span class="sale">♡ SALE</span><small class="product-type">ACCESSORIES</small><h3>Reach For The Stars Tote</h3><p>Premium canvas tote featuring the “Reach For The Stars” design. Spacious, durable, and built for everyday carry.</p><span class="price">$12.00</span><span class="old-price">$20.00</span><br><a class="buy" href="mailto:info@snbjrrecords.co?subject=Color.%20Reach%20For%20The%20Stars%20Tote">Order inquiry</a></article>
+    <article class="product"><div class="sprite product-photo pos-shirt" role="img" aria-label="Reach For The Stars t-shirt"></div><span class="sale">♡ SALE</span><small class="product-type">APPAREL</small><h3>Reach For The Stars Shirt</h3><p>Official unisex tee with the bold “Reach For The Stars” graphic. Soft cotton blend, available in multiple sizes.</p><span class="price">$17.00</span><span class="old-price">$25.00</span><br><a class="buy" href="mailto:info@snbjrrecords.co?subject=Color.%20Reach%20For%20The%20Stars%20Shirt">Order inquiry</a></article>
+  </div>
+</div></section>
+
+<section class="section" id="music"><div class="wrap"><div class="eyebrow">DISCOGRAPHY</div><h2 class="section-heading">RELEASES</h2>
+  <div class="release-grid">
+    <article class="release"><div class="sprite release-photo pos-tnt" role="img" aria-label="Color. TNT single cover artwork"></div><small class="release-type">SINGLE</small><h3>TNT</h3><p>The latest single from Color. — an honest, relatable anthem that hits like TNT.</p><a class="listen" href="https://open.spotify.com/search/Color.%20TNT" target="_blank" rel="noreferrer">Listen now ↗</a></article>
+    <article class="release"><div class="sprite release-photo pos-authentic" role="img" aria-label="Color. The Authentic Part One cover artwork"></div><small class="release-type">EP</small><h3>Authentic, Pt. 1</h3><p>A bold, genre-bending EP that showcases Color.’s authentic sound.</p><a class="listen" href="https://open.spotify.com/search/Color.%20Authentic%20Pt.%201" target="_blank" rel="noreferrer">Listen now ↗</a></article>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="footer-row"><a class="logo" href="/">S.N.B.JR.<small>RECORDS</small></a><p>Color. · S.N.B.JR. Records<br>Chicago, Illinois</p><a href="/#artists">← Back to all artists</a></div><div class="copyright">© 2026 S.N.B.JR. RECORDS, LLC. ALL RIGHTS RESERVED. · STOP NEGATIVE. JUST RISE.</div></div></footer>
+<script>
+const menu=document.getElementById('menu'),links=document.getElementById('navLinks');
+menu.addEventListener('click',()=>links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+</script>
+</body></html>
